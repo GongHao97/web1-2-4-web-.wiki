@@ -12,3 +12,11 @@
 myeclipse+mysql（sqlyog）
 并将本项目部署到tomcat下打开。
 为防止您无法浏览，我将给您展示一些网站实体截图。
+!https://github.com/DogbigMouse/web-/blob/master/web%E5%B7%A5%E7%A8%8B/%E7%94%A8%E6%88%B7%E7%99%BB%E5%BD%95.png!
+!https://github.com/DogbigMouse/web-/blob/master/web%E5%B7%A5%E7%A8%8B/%E7%AE%A1%E7%90%86%E5%91%98%E7%99%BB%E9%99%86.png!
+!https://github.com/DogbigMouse/web-/blob/master/web%E5%B7%A5%E7%A8%8B/%E7%94%A8%E6%88%B7%E7%99%BB%E5%BD%95.png!
+!https://github.com/DogbigMouse/web-/blob/master/web%E5%B7%A5%E7%A8%8B/%E7%94%A8%E6%88%B7%E4%B8%BB%E9%A1%B5.png!
+!https://github.com/DogbigMouse/web-/blob/master/web%E5%B7%A5%E7%A8%8B/%E7%94%A8%E6%88%B7%E6%9F%A5%E7%9C%8B%E8%AF%A6%E6%83%85.png!
+!https://github.com/DogbigMouse/web-/blob/master/web%E5%B7%A5%E7%A8%8B/%E4%BF%AE%E6%94%B9.png!
+!https://github.com/DogbigMouse/web-/blob/master/web%E5%B7%A5%E7%A8%8B/%E5%88%A0%E9%99%A4%E4%BF%AE%E6%94%B9.png!
+!https://github.com/DogbigMouse/web-/blob/master/web%E5%B7%A5%E7%A8%8B/%E6%B7%BB%E5%8A%A0.png!
